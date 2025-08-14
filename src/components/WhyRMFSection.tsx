@@ -1,4 +1,5 @@
 import React from 'react';
+import qualityGuaranteeImage from '../assets/quality_guarantee.jpg';
 
 const WhyRMFSection: React.FC = () => {
   return (
@@ -7,7 +8,7 @@ const WhyRMFSection: React.FC = () => {
         {/* Placeholder image – replace src later */}
         <div className="w-full md:w-1/2">
           <img
-            src="https://ruirumabati.co.ke/images/2023/07/02/ruiru-mabati-side.jpg"
+            src={qualityGuaranteeImage}
             alt="Quality guarantee"
             className="w-full h-auto rounded shadow-lg object-cover"
           />
@@ -15,7 +16,7 @@ const WhyRMFSection: React.FC = () => {
 
         {/* Text content */}
         <div className="w-full md:w-1/2 text-maisha-navy">
-          <p className="uppercase text-sm tracking-widest mb-2">[ Why RMF ]</p>
+          <p className="uppercase text-sm tracking-widest mb-2">[ Why Ruiru ]</p>
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Quality guarantee</h2>
           <p className="leading-relaxed mb-6 text-gray-700">
             Our products have 15&nbsp;years warranty and are KEBS certified. We offer a wide variety of profiles and colours
