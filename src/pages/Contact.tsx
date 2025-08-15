@@ -81,7 +81,7 @@ const Contact = () => {
                   <Phone className="w-6 h-6 mr-4 mt-1" />
                   <div>
                     <p className="text-lg">
-                      SALES : +254 751 974 764
+                      SALES : +254 755 071 166
                     </p>
                   </div>
                 </div>
@@ -90,7 +90,7 @@ const Contact = () => {
                   <Phone className="w-6 h-6 mr-4 mt-1" />
                   <div>
                     <p className="text-lg">
-                      WHATSAPP : +254 751 974 764
+                      WHATSAPP : +254 755 071 166
                     </p>
                   </div>
                 </div>

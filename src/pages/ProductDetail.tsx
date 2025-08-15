@@ -153,15 +153,15 @@ const ProductDetail = () => {
                     <div className="mt-6 flex flex-col space-y-3">
                       <div className="flex flex-col sm:flex-row gap-3">
                         <a 
-                          href="tel:+254751974764" 
+                          href="tel:+254755071166" 
                           className="flex-1 flex items-center justify-center border border-maisha-navy text-maisha-navy hover:bg-maisha-navy hover:text-white px-4 py-3 rounded-md transition-colors duration-300 font-medium"
                         >
                           <Phone className="w-5 h-5 mr-2" />
-                          Call to Order: +254 751 974 764
+                          Call to Order: +254 755 071 166
                         </a>
                         
                         <a 
-                          href="https://wa.me/254751974764?text=Hello%2C%20I'm%20interested%20in%20your%20products"
+                          href="https://wa.me/254755071166?text=Hello%2C%20I'm%20interested%20in%20your%20products"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="flex-1 flex items-center justify-center bg-[#25D366] hover:bg-[#128C7E] text-white px-4 py-3 rounded-md transition-colors duration-300 font-medium"

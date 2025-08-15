@@ -7,10 +7,10 @@ const ProductsSection = () => {
   const productsToDisplay = productData.slice(0, 9);
 
   return (
-    <section className="py-16 bg-maisha-navy">
+    <section className="py-16 bg-ruiru-orange-light">
       <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-white text-center mb-4">OUR PRODUCTS</h2>
-        <p className="text-white text-center max-w-3xl mx-auto mb-12">
+        <h2 className="text-3xl md:text-4xl font-bold text-ruiru-secondary text-center mb-4">OUR PRODUCTS</h2>
+        <p className="text-ruiru-secondary text-center max-w-3xl mx-auto mb-12">
           Discover our range of high-quality, KEBS-standard roofing sheets. Durable, functional, and strong, 
           with a wide variety to meet every customer need.
         </p>

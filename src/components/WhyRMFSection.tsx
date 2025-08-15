@@ -1,5 +1,4 @@
 import React from 'react';
-import qualityGuaranteeImage from '../assets/quality_guarantee.jpg';
 
 const WhyRMFSection: React.FC = () => {
   return (
@@ -8,7 +7,7 @@ const WhyRMFSection: React.FC = () => {
         {/* Placeholder image – replace src later */}
         <div className="w-full md:w-1/2">
           <img
-            src={qualityGuaranteeImage}
+            src="https://www.ruirumabati.co.ke/images/2023/07/03/about.jpg"
             alt="Quality guarantee"
             className="w-full h-auto rounded shadow-lg object-cover"
           />
@@ -21,7 +20,7 @@ const WhyRMFSection: React.FC = () => {
           <p className="leading-relaxed mb-6 text-gray-700">
             Our products have 15&nbsp;years warranty and are KEBS certified. We offer a wide variety of profiles and colours
             to choose from. Visit our showroom in Ruiru Town Kenya or order online through this website: call us on
-            +254 751 974 764 and enjoy our free delivery service to your doorstep in just 72&nbsp;hours. Ruiru Mabati Factory…
+            +254 755 071 166 and enjoy our free delivery service to your doorstep in just 72&nbsp;hours. Ruiru Mabati Factory…
             <em> Mali safi kwa bei poa.</em>
           </p>
           <a

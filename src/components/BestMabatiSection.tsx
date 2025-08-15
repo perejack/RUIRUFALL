@@ -54,13 +54,11 @@ const BestMabatiSection: React.FC = () => {
           {/* Placeholder video / image */}
           <div className="w-full aspect-video bg-gray-200 rounded shadow-lg flex items-center justify-center text-gray-500">
             {/* Replace iframe src with actual YouTube video if desired */}
-            <iframe
-              className="w-full h-full rounded"
-              src="https://www.youtube.com/embed/eGc2j_aX9ZA"
-              title="Ruiru Mabati Factory Video"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            ></iframe>
+            <img
+              src="https://www.ruirumabati.co.ke/images/interior/sales-team.jpg"
+              alt="Ruiru Mabati CSR"
+              className="w-full h-full object-cover rounded"
+            />
           </div>
         </div>
       </div>

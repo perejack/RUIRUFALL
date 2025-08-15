@@ -1,9 +1,8 @@
+import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { ShoppingCart, Menu, X, Phone } from 'lucide-react';
 
-import { useState } from "react";
-import { Link, NavLink } from "react-router-dom";
-import AnimatedCallButton from '@/components/AnimatedCallButton';
-
-const Header = () => {
+const Header: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const toggleMenu = () => {
@@ -11,24 +10,91 @@ const Header = () => {
   };
 
   return (
-    <header className="relative z-30">
-      {/* Top Contact Bar */}
-      <div className="bg-white text-gray-900 text-xs md:text-sm flex justify-between items-center py-2">
+    <header className="bg-gradient-to-r from-ruiru-green to-ruiru-primary shadow-xl sticky top-0 z-50 border-b-4 border-ruiru-accent">
+      {/* Top contact bar */}
+      <div className="bg-ruiru-white text-ruiru-dark text-xs md:text-sm flex justify-between items-center py-3 px-4 border-b border-ruiru-light">
         {/* Phone Number */}
-        <div className="flex items-center space-x-2 ml-4">
-          <svg className="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H5a2 2 0 01-2-2V5zm13 7a9 9 0 01-9 9c-1.657 0-3-1.343-3-3v-1a1 1 0 011-1h2a1 1 0 011 1v1c0 .552.448 1 1 1a7 7 0 007-7c0-.552-.448-1-1-1h-1a1 1 0 01-1-1V7a1 1 0 011-1h1c1.657 0 3 1.343 3 3a9 9 0 01-9 9z"/></svg>
-          <a href="tel:+254751974764" className="text-blue-600 font-bold text-lg md:text-xl">+254 751 974 764</a>
+        <div className="flex items-center space-x-3">
+          <div className="bg-ruiru-primary p-2 rounded-full shadow-md">
+            <Phone className="w-4 h-4 text-white" />
+          </div>
+          <a href="tel:+254755071166" className="text-ruiru-dark font-bold text-lg md:text-xl hover:text-ruiru-primary transition-colors duration-300">
+            +254 755 071 166
+          </a>
         </div>
         {/* Cart and Menu */}
-        <div className="flex items-center space-x-2 mr-4">
-          <button className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-full shadow-lg text-base hover:scale-105 transition-transform">
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L3 9z"/></svg>
+        <div className="flex items-center space-x-3">
+          <button className="bg-ruiru-accent hover:bg-ruiru-red-dark text-white font-bold py-2 px-4 rounded-full shadow-lg text-base hover:scale-105 transition-all duration-300 border-2 border-transparent hover:border-ruiru-red-light">
+            <ShoppingCart className="w-5 h-5" />
           </button>
-          <button onClick={toggleMenu} className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-full shadow-lg text-base hover:scale-105 transition-transform">
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <button
+            onClick={toggleMenu}
+            className="bg-ruiru-dark hover:bg-ruiru-secondary text-white font-bold py-2 px-4 rounded-full shadow-lg text-base hover:scale-105 transition-all duration-300 border-2 border-transparent hover:border-ruiru-light"
+          >
+            {isMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
         </div>
       </div>
+
+      {/* Main Navigation */}
+      <nav className="bg-ruiru-white shadow-lg">
+        <div className="container mx-auto px-4">
+          <div className="flex justify-between items-center py-4">
+            {/* Logo */}
+            <Link to="/" className="flex items-center space-x-3">
+              <div className="bg-gradient-to-r from-ruiru-primary to-ruiru-secondary p-3 rounded-xl shadow-lg">
+                <span className="text-white font-bold text-xl">R</span>
+              </div>
+              <div>
+                <h1 className="text-2xl font-bold text-ruiru-dark">Ruiru Mabati</h1>
+                <p className="text-sm text-ruiru-secondary">Rolling Mills</p>
+              </div>
+            </Link>
+
+            {/* Desktop Navigation */}
+            <div className="hidden md:flex space-x-8">
+              <Link to="/" className="text-ruiru-dark hover:text-ruiru-primary font-semibold transition-colors duration-300 border-b-2 border-transparent hover:border-ruiru-primary py-2">
+                Home
+              </Link>
+              <Link to="/products" className="text-ruiru-dark hover:text-ruiru-primary font-semibold transition-colors duration-300 border-b-2 border-transparent hover:border-ruiru-primary py-2">
+                Products
+              </Link>
+              <Link to="/about" className="text-ruiru-dark hover:text-ruiru-primary font-semibold transition-colors duration-300 border-b-2 border-transparent hover:border-ruiru-primary py-2">
+                About
+              </Link>
+              <Link to="/manufacturing" className="text-ruiru-dark hover:text-ruiru-primary font-semibold transition-colors duration-300 border-b-2 border-transparent hover:border-ruiru-primary py-2">
+                Manufacturing
+              </Link>
+              <Link to="/contact" className="bg-ruiru-accent hover:bg-ruiru-red-dark text-white px-6 py-2 rounded-full font-semibold transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+                Contact
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        {/* Mobile Navigation */}
+        {isMenuOpen && (
+          <div className="md:hidden bg-ruiru-light border-t border-ruiru-primary">
+            <div className="container mx-auto px-4 py-4 space-y-4">
+              <Link to="/" className="block text-ruiru-dark hover:text-ruiru-primary font-semibold py-2 border-l-4 border-transparent hover:border-ruiru-primary pl-4 transition-all duration-300">
+                Home
+              </Link>
+              <Link to="/products" className="block text-ruiru-dark hover:text-ruiru-primary font-semibold py-2 border-l-4 border-transparent hover:border-ruiru-primary pl-4 transition-all duration-300">
+                Products
+              </Link>
+              <Link to="/about" className="block text-ruiru-dark hover:text-ruiru-primary font-semibold py-2 border-l-4 border-transparent hover:border-ruiru-primary pl-4 transition-all duration-300">
+                About
+              </Link>
+              <Link to="/manufacturing" className="block text-ruiru-dark hover:text-ruiru-primary font-semibold py-2 border-l-4 border-transparent hover:border-ruiru-primary pl-4 transition-all duration-300">
+                Manufacturing
+              </Link>
+              <Link to="/contact" className="block bg-ruiru-accent hover:bg-ruiru-red-dark text-white px-4 py-3 rounded-lg font-semibold transition-all duration-300 text-center">
+                Contact Us
+              </Link>
+            </div>
+          </div>
+        )}
+      </nav>
     </header>
   );
 };

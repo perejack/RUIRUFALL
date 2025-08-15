@@ -63,10 +63,30 @@ export default {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				},
-				maisha: {
-					navy: '#272B62',
-					red: '#DC2626',
-					darknavy: '#1A1F2C',
+				ruiru: {
+					primary: '#22C55E',      // Vibrant green
+					secondary: '#16A34A',    // Darker green
+					accent: '#EF4444',       // Bright red
+					dark: '#15803D',         // Deep green
+					light: '#DCFCE7',        // Light green
+					white: '#FFFFFF',        // Pure white
+					cream: '#FEFEFE',        // Off-white
+					red: {
+						DEFAULT: '#EF4444',   // Main red
+						dark: '#DC2626',      // Dark red
+						light: '#FEE2E2',     // Light red
+					},
+					green: {
+						DEFAULT: '#22C55E',   // Main green
+						dark: '#15803D',      // Dark green
+						light: '#DCFCE7',     // Light green
+						emerald: '#10B981',   // Emerald green
+					},
+					orange: {
+						DEFAULT: '#F97316',   // Main orange
+						dark: '#EA580C',      // Dark orange
+						light: '#FFEDD5',     // Light orange for backgrounds
+					}
 				}
 			},
 			borderRadius: {

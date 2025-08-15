@@ -44,7 +44,7 @@ const FloatingWhatsAppButton = () => {
       
       {/* WhatsApp button that's always visible with online indicator inside */}
       <a
-        href="https://wa.me/+254751974764?text=Hello,%20I'm%20interested%20in%20your%20roofing%20products"
+        href="https://wa.me/254755071166?text=Hello,%20I'm%20interested%20in%20your%20roofing%20products"
         target="_blank"
         rel="noopener noreferrer"
         className="rounded-full shadow-2xl hover:shadow-xl transition-all duration-300 flex items-center justify-center bg-white p-1 focus:outline-none hover:scale-110 transform-gpu relative"
